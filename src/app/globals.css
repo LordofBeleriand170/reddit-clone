@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --input-bg: #ffffff;
+  --user-bg: #ffffff;
+  --component-bg: #ffffff;
+  --modal: #ffffff;
+  --button-bg: #efefef;
+  --input-border: #d1d5db;
+  --border: #d1d5db;
+  --input-text: #000000;
+  --gray-text: #718096;
+  --loading: #e2e8f0;
+  --light-gray: #f7fafc;
+  --hover: #f7fafc;
+  --disabled: #e2e8f0;
+  --icon: #718096;
+  --search-button: #3182ce;
+}
+
+html.dark {
+  --input-bg: #1a1a1a;
+  --user-bg: #1e1f20;
+  --component-bg: #000000;
+  --modal: #1f1f1f;
+  --button-bg: #2b2b2b;
+  --border: #4a5568;
+  --input-text: #ededed;
+  --gray-text: #82959b;
+  --loading: #82959b;
+  --light-gray: #1e1f20;
+  --hover: #181818;
+  --disabled: #3182ce;
+  --icon: #82959b;
+  --search-button: #25649e;
+}
+
+#input {
+  color: var(--input-text);
+  border-radius: 9999px; 
+  height: 2.5rem; 
+  padding-left: 1rem; 
+  transition:
+    background-color 0.3s,
+    border-color 0.3s,
+    color 0.3s;
+}
+
+#searchResult {
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+}
+
+#searchButton {
+  background-color: var(--search-button);
+}
+
+#icon {
+  fill: var(--icon);
+}
+
+#buttonHover:hover {
+  background-color: var(--hover);
+}
+
+#postOption:hover,
+#communityInfo,
+#postHistory {
+  background-color: var(--light-gray);
+}
+
+#modal {
+  background-color: var(--modal);
+  color: var(--input-text);
+}
+
+#page,
+#postOption {
+  background-color: var(--component-bg);
+}
+
+#communityButton,
+#cancelButton {
+  background-color: var(--user-bg);
+  border: 1px solid var(--input-border);
+  color: var(--input-text);
+}
+
+#voteComponent,
+#messageCount,
+#imageSlideButton,
+#saveDraft {
+  background-color: var(--button-bg);
+}
+
+html.dark #communityButton,
+#cancelButton,
+#shareThoughts,
+form,
+input:not(#input) {
+  border: 1px solid var(--border);
+}
+
+#username,
+#password,
+#email,
+#confirmPassword,
+#commentForm {
+  border: 1px solid var(--border);
+}
+html.dark #postImages,
+#imageSlideButton,
+#search {
+  border: none;
+}
+
+html.dark #userOption,
+#hover,
+#likeButton {
+  background-color: transparent; 
+}
+
+html.dark #post:hover {
+  background-color: var(--border);
+}
+
+html.dark #gray-text {
+  color: var(--gray-text);
+}
+
+html.dark #messageCount,
+#loadingComponent,
+#button,
+#category-button {
+  color: var(--input-text);
+}
+
+#imageCount {
+  color: #ffffff;
+}
+
+#button-menu {
+  background-color: var(--input-bg);
+}
+
+#disabled {
+  background-color: var(--disabled);
+}
+
+#background {
+  background-color: var(--light-gray);
+}
+
+#loading {
+  background-color: var(--loading);
+}
+
+nav {
+  background-color: var(--component-bg);
+  border-bottom: 1px solid var(--border);
+}
+
+#border {
+  border-left: 1px solid var(--border);
+}
+#color {
+  color: #2b6cb0;
+}
+
+#joined {
+  color: #ffffff;
+}
+
+span,
+a,
+textarea,
+h2,
+button,
+p {
+  color: var(--input-text); 
+}
+
+form {
+  border: none;
+}
+
+form > div > input {
+  border: none;
+}
